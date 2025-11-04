@@ -7,6 +7,7 @@ import Dashboard from "./pages/Dashboard";
 import AddVehicle from "./pages/AddVehicle";
 import Recharge from "./pages/Recharge";
 import Transactions from "./pages/Transactions";
+import Home from "./pages/Home";
 
 function App() {
   return (
@@ -19,7 +20,8 @@ function App() {
           </div>
           <div className="col-md-9 col-lg-10 mt-3">
             <Routes>
-              <Route path="/" element={<Dashboard />} />
+              <Route path="/" element={<Home />} />
+              <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/login" element={<Login />} />
               <Route path="/add-vehicle" element={<AddVehicle />} />
               <Route path="/recharge" element={<Recharge />} />
