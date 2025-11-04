@@ -20,28 +20,20 @@ This project was created as part of the frontend development assignment given by
 -JavaScript (ES6+)
 -Create React App
 
-## Folder Structure
-src/
-├── components/        # Reusable UI components used across pages
-│   ├── Navbar.jsx     # Top navigation bar
-│   ├── Sidebar.jsx    # Sidebar navigation for dashboard
-│   └── VehicleCard.jsx # Card component to display vehicle info
-│
-├── pages/             # Application pages and main views
-│   ├── Login.jsx       # User login page
-│   ├── Dashboard.jsx   # Overview of vehicles and recharge status
-│   ├── AddVehicle.jsx  # Form to add new vehicle details
-│   ├── Recharge.jsx    # Page to recharge FASTag balance
-│   └── Transactions.jsx # Displays recharge history
-│
-├── App.jsx             # Main app component with routing setup
-├── index.js            # Entry point of the application
-└── index.css           # Global styles and Tailwind setup
+## 📂 Project Structure
 
+| Folder / File | Description |
+|----------------|-------------|
+| `src/components/` | Contains reusable UI components (Navbar, Sidebar, VehicleCard) |
+| `src/pages/` | App pages — Login, Dashboard, AddVehicle, Recharge, Transactions |
+| `App.jsx` | Main app file with routing |
+| `index.js` | React entry point |
+| `index.css` | Global styles (Bootstrap + custom) |
+| `serviceWorkerRegistration.js` | PWA registration setup |
 
 ## How to Run Locally
 Clone the repository
-git clone https://github.com/your-username/fastag-recharge.git
+git clone https://github.com/shrutisinha74168/fastag-recharge
 
 
 ## Go to the project folder

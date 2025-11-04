@@ -22,7 +22,6 @@ function AppNavbar() {
         }}
       >
         <Container>
-          {/* 🔹 FASTag-style logo */}
           <motion.div whileHover={{ scale: 1.05 }}>
             <Navbar.Brand
               as={Link}
