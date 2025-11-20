@@ -33,7 +33,7 @@ This project was created as part of the frontend development assignment given by
 
 ## How to Run Locally
 Clone the repository
-git clone https://github.com/shrutisinha74168/fastag-recharge
+git clone https://github.com/iamshrutisinha16/fastag-recharge
 
 
 ## Go to the project folder
