@@ -1,7 +1,7 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ListGroup } from "react-bootstrap";
-import { motion } from "framer-motion"; // 👈 animation ke liye
+import { motion } from "framer-motion"; 
 
 function Sidebar() {
   const location = useLocation();
@@ -51,7 +51,7 @@ function Sidebar() {
                 style={{
                   color: isActive ? "#00695c" : "#333",
                   backgroundColor: isActive ? "#e0f2f1" : "transparent",
-                  borderLeft: isActive ? "5px solid #00695c" : "5px solid transparent",
+                  borderLeft: isActive ? "5px solid #19b3a1ff" : "5px solid transparent",
                   transition: "all 0.3s ease",
                 }}
               >
